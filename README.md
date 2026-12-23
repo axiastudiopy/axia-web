@@ -5,7 +5,8 @@ Sitio estático: un solo `index.html` y la carpeta `img/`. No necesita instalar 
 ## Estructura
 
 ```
-index.html              Página, estilos, scripts y textos de los proyectos
+index.html              Página en español: estilos, scripts y textos de los proyectos
+en/index.html           La misma página en inglés (usa las fotos de ../img/)
 img/marca/              Logo de AXIA y favicon
 img/clientes/           Logos de la grilla "Marcas que confiaron en nosotros"
 img/proyectos/<slug>/   Fotos de cada caso (una carpeta por proyecto)
@@ -40,6 +41,16 @@ y abrir http://localhost:8000
 3. Los sectores disponibles están en `var SECTORES = {`. Si se agrega uno nuevo, el filtro aparece solo.
 
 Cada caso se abre en `#p-<slug>`, por ejemplo `#p-recorrida`.
+
+## Versión en inglés
+
+`en/index.html` es una copia traducida, no se genera sola. Todo cambio de texto, proyecto o
+estilo en `index.html` hay que repetirlo ahí, con estas diferencias:
+
+- Las rutas de imágenes empiezan con `../img/`.
+- Los miles van con coma (`1,500+`).
+- Las palabras de `DISCIPLINAS` (`kw`) están en inglés y deben coincidir con `servicios`.
+- `slug` y `sector` no se traducen.
 
 ## Reglas de contenido
 
